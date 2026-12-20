@@ -219,7 +219,3 @@ The JSON database stores full document text and embeddings in readable form. Use
 - Generation currently returns a full answer, **not token streaming**. There is no typewriter animation claim.
 - The local JSON file is suitable for learning, not for concurrent production deployments or handling sensitive documents.
 - `httplib.py` is a separate best-effort Python compatibility layer, not a drop-in implementation of every `cpp-httplib` feature.
-
-## License
-
-The previous README described the project as MIT-licensed. To distribute it under MIT, add a `LICENSE` file containing the appropriate license text and copyright notice.
