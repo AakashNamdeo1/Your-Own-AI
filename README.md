@@ -39,7 +39,6 @@ VectorDB/
 - Modern browser with JavaScript enabled
 - **Optional for RAG:** [Ollama](https://ollama.com/) running on your computer, with the two models below
 
-A C++ compiler, MSYS2, and `g++` are **not needed** for this Python version. Git is optional unless you plan to version-control your project.
 
 ## Quick start
 
