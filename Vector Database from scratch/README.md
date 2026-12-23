@@ -183,9 +183,6 @@ python main.py
 Download an alternative model with `ollama pull llama3.2:1b` before switching. **Do not change the embedding model after storing documents without migrating/re-embedding saved data.** A mismatch in dimensions is reported as an error; different embedding models with the same dimensions are also not interchangeable.
 
 ## Data and Git hygiene
-
-The shipped `.gitignore` excludes `vectordb_data.json`, `*.tmp`, Python caches, virtual environments, `.env` files, logs, IDE metadata, and old C/C++ binaries. It **does not** ignore `main.py`, `frontend.py`, `httplib.py`, or this README.
-
 `.gitignore` only affects **untracked** files. If `vectordb_data.json` was committed previously, remove it from Git tracking without deleting your local copy:
 
 ```bash
