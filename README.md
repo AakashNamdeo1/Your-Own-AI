@@ -13,7 +13,7 @@ VectorDB/
 └── README.md           # This guide
 ```
 
-**What runs what?** `main.py` imports `INDEX_HTML` from `frontend.py` and serves it at `/`. You start **only `main.py`**. The `httplib.py` module is retained for other scripts that use `httplib.Server` / `httplib.Client`; the FastAPI app does **not** require it. Store all files in the same directory. The file named `.gitignore` must have the leading dot, not `.txt`.
+**What runs what?** `main.py` imports `INDEX_HTML` from `frontend.py` and serves it at `/`. You start **only `main.py`**. The `httplib.py` module is retained for other scripts that use `httplib.Server` / `httplib.Client`; the FastAPI app does **not** require it. Store all files in the same directory. 
 
 `vectordb_data.json` is created next to `main.py` when data is first changed. It is deliberately excluded by `.gitignore`. Do not commit private documents or secrets.
 
