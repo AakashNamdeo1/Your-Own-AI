@@ -2,8 +2,6 @@
 
 An educational, locally hosted vector-search dashboard built with **Python, FastAPI, HTML/CSS/JavaScript, and Ollama**. Explore approximate HNSW search, exact KD-tree and brute-force search, visualize 16-dimensional demo vectors with 2D PCA, and ask questions about your own documents using local retrieval-augmented generation (RAG).
 
-> This README describes the **current Python project**. The earlier C++/`main.cpp`/`httplib.h`/`index.html` build instructions do **not** apply to these files. The HNSW code is intended for learning and testing, not a production-grade vector database.
-
 ## Project files
 
 ```text
@@ -41,7 +39,6 @@ VectorDB/
 - Modern browser with JavaScript enabled
 - **Optional for RAG:** [Ollama](https://ollama.com/) running on your computer, with the two models below
 
-A C++ compiler, MSYS2, and `g++` are **not needed** for this Python version. Git is optional unless you plan to version-control your project.
 
 ## Quick start
 
