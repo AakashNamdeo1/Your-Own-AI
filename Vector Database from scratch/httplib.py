@@ -23,7 +23,7 @@ from typing import Any, Callable, Dict, Iterable, List, Optional, Tuple
 CPPHTTPLIB_VERSION = "0.42.0"
 CPPHTTPLIB_VERSION_NUM = "0x002a00"
 
-# Configuration defaults (matching cpp-httplib)
+# Default HTTP configuration
 CPPHTTPLIB_KEEPALIVE_TIMEOUT_SECOND = 5
 CPPHTTPLIB_KEEPALIVE_TIMEOUT_CHECK_INTERVAL_USECOND = 10000
 CPPHTTPLIB_KEEPALIVE_MAX_COUNT = 100
