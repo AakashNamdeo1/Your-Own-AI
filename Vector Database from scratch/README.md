@@ -212,4 +212,4 @@ The JSON database stores full document text and embeddings in readable form. Use
 - Document chunks are searched by **exact cosine ranking**, not by the demo-vector HNSW graph.
 - Generation currently returns a full answer, **not token streaming**. There is no typewriter animation claim.
 - The local JSON file is suitable for learning, not for concurrent production deployments or handling sensitive documents.
-- `httplib.py` is a separate best-effort Python compatibility layer, not a drop-in implementation of every `cpp-httplib` feature.
+- `httplib.py` is a lightweight HTTP client/server utility tailored for this project, not a full-featured production HTTP framework.
